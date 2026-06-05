@@ -1,0 +1,6 @@
+# Summary statistics
+print(df.describe())
+
+# Skewness & Kurtosis
+print(df.skew())
+print(df.kurt())
