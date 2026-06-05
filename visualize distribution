@@ -1,0 +1,10 @@
+import matplotlib.pyplot as plt
+import seaborn as sns
+
+# Histogram
+sns.histplot(df['column_name'])
+plt.show()
+
+# Boxplot
+sns.boxplot(x=df['column_name'])
+plt.show()
