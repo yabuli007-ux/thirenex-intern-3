@@ -1,0 +1,6 @@
+# Correlation matrix
+corr = df.corr()
+
+# Heatmap
+sns.heatmap(corr, annot=True, cmap="coolwarm")
+plt.show()
